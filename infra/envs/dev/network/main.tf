@@ -1,7 +1,7 @@
 terraform {
   required_version = ">= 1.6"
   backend "s3" {
-    bucket         = "payments-lab-tfstate-977574654037"
+    bucket         = "payments-lab-tfstate-632371954372"
     key            = "dev/network/terraform.tfstate"
     region         = "ap-south-1"
     dynamodb_table = "tf-locks"
